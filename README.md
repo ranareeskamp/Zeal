@@ -1,57 +1,65 @@
 # Zeal | B2B2B2C SaaS Payments Platform
 
-Product Management Portfolio | Fintech · SaaS · Payments · Platform Products
+**Product Management Portfolio | Fintech · SaaS · Payments · Platform Products**
 
-Overview
+## Overview
 
 Zeal is a B2B2B2C SaaS payments platform connecting payment providers, merchants, and end consumers through an integrated payments and loyalty ecosystem.
 
-The platform operates across three interconnected product areas, enabling payment providers to integrate Zeal into their payment infrastructure, manage their merchant networks, and monitor merchant performance; merchants to access digital tools and self-service capabilities; and consumers to benefit from enhanced payment and loyalty experiences.
+The ecosystem consists of four interconnected platforms:
+
+- **Payment Provider Platform:** Enables payment providers to integrate Zeal into their payment terminals, manage their merchant networks, and monitor merchant performance.
+- **Merchant Platform:** Provides merchants with performance analytics, automated customer segmentation, targeted engagement strategies, and loyalty capabilities.
+- **POS (Point of Sale):** Connects in-person payment experiences with integrated loyalty capabilities.
+- **Admin Platform:** Supports internal operations through payment provider approvals and merchant and payment provider management.
 
 As a Product Manager at Zeal, I worked across this ecosystem, driving product initiatives focused on platform development, merchant experience, operational efficiency, payment integrations, and customer-facing experiences.
 
-This repository showcases selected product initiatives, challenges, solutions, and outcomes from my work across the Zeal product ecosystem.
+This repository showcases selected product initiatives, challenges, product decisions, solutions, and outcomes from my work across the Zeal product ecosystem.
 
-### Key Achievements
+## Key Achievements
 
-100% adoption: Achieved 100% adoption of the merchant upload functionality among integrated payment providers.
+- **100% Adoption:** Achieved 100% adoption of the merchant upload functionality among integrated payment providers.
+- **0-to-1 Product Development:** Built the Payment Provider Platform from the ground up.
+- **Merchant Intelligence:** Built performance analytics and automated customer segmentation capabilities for merchants.
+- **Marketing Automation:** Built automated customer engagement strategies based on customer segments.
+- **Platform Development:** Contributed to the development of an interconnected ecosystem spanning payment providers, merchants, consumers, and internal operations.
 
-0-to-1 Product Development: Built the Payment Provider Platform from the ground up.
+---
 
-Merchant Intelligence: Built performance analytics and automated customer segmentation capabilities for merchants.
+## Product Portfolio
 
-Marketing Automation: Built automated customer engagement strategies based on customer segments.
-
-Platform Development: Contributed to the development of an interconnected ecosystem spanning payment providers, merchants, consumers, and internal operations.
-### Product Portfolio
 ### 01. Payment Provider Platform
 
-I owned the product development from initial concept and requirements definition through solution design, development, and delivery, translating business and operational needs into a scalable platform.
-the Payment Provider Platform is a centralised SaaS solution designed to help payment providers integrate Zeal into their payment terminals, manage their merchant networks, and monitor merchant performance.
+The Payment Provider Platform is a centralised SaaS solution designed to help payment providers integrate Zeal into their payment terminals, manage their merchant networks, and monitor merchant performance.
 
-**Product Approach & Ownership**, 
+I owned the product development from initial concept and requirements definition through solution design, development, and delivery, translating business and operational needs into a scalable platform.
+
+**Product Approach & Ownership**
+
 - Identified the need for a centralised platform to manage payment provider integrations and merchant networks.
 - Defined the product scope and translated operational requirements into platform capabilities.
 - Prioritised merchant self-service onboarding to reduce reliance on manual processes.
-- Worked with design and engineering to translate requirements into workflows and deliver the platform.
+- Collaborated with design and engineering to translate requirements into workflows and deliver the platform.
 - Drove adoption of the merchant upload functionality across integrated payment providers, reaching 100% adoption.
-  
-**Core capabilities:**
 
-- **Payment Terminal Integration:** Enable payment providers to integrate Zeal's services into their existing payment terminal infrastructure.
-- **Merchant Management:** Provide tools to manage merchant accounts, relationships, and activities across their networks.
-- **Merchant Upload:** Enable payment providers to upload and onboard merchant information through a streamlined workflow.
-- **Performance Monitoring:** Enable payment providers to monitor merchant performance and track relevant operational and business metrics.
-- **Operational Visibility:** Provide centralised access to merchant activity and performance insights to support operational oversight and informed decision-making.
+**Core Capabilities**
 
-**Key Achievement:**
+- **Payment Terminal Integration:** Enabled payment providers to integrate Zeal's services into their existing payment terminal infrastructure.
+- **Merchant Management:** Provided tools to manage merchant accounts, relationships, and activities across their networks.
+- **Merchant Upload:** Enabled payment providers to upload and onboard merchant information through a streamlined workflow.
+- **Performance Monitoring:** Enabled payment providers to monitor merchant performance and track relevant operational and business metrics.
+- **Operational Visibility:** Provided centralised access to merchant activity and performance insights to support operational oversight and informed decision-making.
 
-- Achieved **100% adoption of the merchant upload functionality among integrated payment providers**, replacing reliance on the previous manual onboarding approach.
+**Key Achievement**
 
-**Product Impact:**
+Achieved **100% adoption of the merchant upload functionality among integrated payment providers**, replacing reliance on the previous manual onboarding approach.
+
+**Product Impact**
 
 Established a centralised platform that enables payment providers to manage their merchant ecosystem, oversee performance, and extend Zeal's capabilities across their payment terminal networks.
-<img width="831" height="644" alt="image" src="https://github.com/user-attachments/assets/002d0d40-3826-40e1-b6bd-44844eea8fca" />
+
+<img width="831" height="644" alt="Payment Provider Platform" src="https://github.com/user-attachments/assets/002d0d40-3826-40e1-b6bd-44844eea8fca" />
 
 ### 02. Merchant Platform
 
@@ -65,45 +73,40 @@ I identified this gap and decided to expand the platform beyond performance moni
 
 I built three core product capabilities from the ground up: performance analytics, automated customer segmentation, and automated customer engagement strategies.
 
-**Core Capabilities & Product Initiatives:**
+**Core Capabilities & Product Initiatives**
 
 - **Performance Analytics:** Built analytics capabilities enabling merchants to track business performance, monitor relevant metrics, and gain actionable insights into their operations and customer activity.
-
 - **Automated Customer Segmentation:** Built an automated segmentation capability that categorised customers based on their behaviour and engagement patterns, helping merchants understand their customer base and identify different customer groups.
-
 - **Automated Engagement Strategies:** Built an automated strategy engine that generated targeted customer outreach strategies based on customer segments, helping merchants engage different groups with relevant retention and engagement initiatives.
 
-- **Automated Loyalty Management:** Enabled loyalty strategies to be configured automatically, with merchants retaining the flexibility to review and adjust loyalty settings based on their business needs.
-
-**Product Value:**
+**Product Impact**
 
 Transformed the merchant experience from basic performance monitoring into a data-driven engagement platform. By connecting analytics, customer segmentation, and automated engagement strategies, the platform enabled merchants to move from understanding their customers to taking targeted actions to improve engagement and retention.
 
-The combination of automation and merchant configurability allowed businesses to benefit from data-driven recommendations while retaining control over their customer engagement and loyalty strategies.
-### 3. POS (Point of Sale)
+The combination of automation and merchant configurability allowed businesses to benefit from data-driven recommendations while retaining control over their customer engagement.
+
+### 03. POS (Point of Sale)
 
 A point-of-sale solution connecting in-person payment experiences with integrated loyalty capabilities.
 
-Featured initiative: Integrated Payment & Loyalty Experience
+**Featured Initiative: Integrated Payment & Loyalty Experience**
 
-Challenge
+**Challenge**
 
 Traditional payment flows presented an opportunity to create a more connected experience by bringing loyalty functionality directly into the payment journey.
 
-Solution
+**Solution**
 
 Worked on redesigning POS payment flows to embed loyalty capabilities into the payment experience.
 
-Key focus areas:
+**Key Focus Areas**
 
-Payment journey optimisation.
+- Payment journey optimisation.
+- Integration of loyalty functionality into POS workflows.
+- Improving the interaction between payment and loyalty experiences.
+- Aligning payment functionality with customer engagement objectives.
 
-Integration of loyalty functionality into POS workflows.
-
-Improving the interaction between payment and loyalty experiences.
-
-Aligning payment functionality with customer engagement objectives.
-<img width="593" height="581" alt="image" src="https://github.com/user-attachments/assets/c101444c-bc67-4fe6-9416-32f0a979b3ee" />
+<img width="593" height="581" alt="POS Platform" src="https://github.com/user-attachments/assets/c101444c-bc67-4fe6-9416-32f0a979b3ee" />
 
 ### 04. Admin Platform
 
@@ -111,28 +114,49 @@ An internal platform designed to support Zeal's operational teams in managing th
 
 The Admin Platform provided the operational capabilities needed to manage onboarding, maintain oversight, and support users across the ecosystem.
 
-**Core capabilities:**
+**Core Capabilities**
 
 - **Payment Provider Approval:** Manage and review payment provider applications, enabling the internal team to assess and approve providers before they join the Zeal ecosystem.
-- **Payment Provider Management:** Provide internal visibility and tools to support and manage tegrated payment providers.
+- **Payment Provider Management:** Provide internal visibility and tools to support and manage integrated payment providers.
 - **Merchant Support:** Enable internal teams to assist merchants and address operational needs.
 - **Operational Management:** Provide centralised administrative capabilities to oversee activities across the platform.
 
-**My Product Contribution:**
-- Product Discovery: Identifying business opportunities, understanding user needs, and uncovering operational challenges.
-- Product Strategy: Defining product vision, direction, objectives, and strategic priorities.
-- Product Roadmapping: Creating and maintaining product roadmaps, defining milestones, sequencing initiatives, and aligning delivery with business objectives.
-- Product Design & UX: Collaborating with UX/UI designers on user journeys, wireframes, workflows, and prototypes to translate user needs into intuitive experiences.
-- Product Definition: Gathering requirements and creating PRDs, user stories, functional specifications, and acceptance criteria.
-- Prioritisation: Evaluating initiatives based on business value, customer needs, technical complexity, and effort.
-- Product Delivery: Working closely with engineering and design teams to drive execution, manage dependencies, and ensure successful delivery.
-- Stakeholder Management: Aligning business and technical stakeholders, managing expectations, and communicating product decisions.
-- Product Analytics: Monitoring product adoption, performance, user behaviour, and business outcomes to identify improvement opportunities.
+**My Product Contribution**
 
-  **Skills & Competencies:**
+Worked on the development of the Admin Platform, with a specific focus on the payment provider approval flow, defining the requirements and workflows needed to support the internal review and approval process.
 
-Product Management: Product Strategy · Product Discovery · Roadmapping · Prioritisation · Requirements Definition · PRD Writing · Stakeholder Management · Cross-functional Delivery
+---
 
-Product Domains: B2B2B2C SaaS · Fintech · Payments · Platform Products · Merchant Experience · POS · Loyalty · Customer Engagement · Marketing Automation
+## Product Management & Ownership
 
-Data & Analytics: Product Analytics · Performance Dashboards · Customer Segmentation · Data-driven Decision Making · Customer Retention
+My responsibilities spanned the product lifecycle across the four platforms.
+
+- **Product Discovery:** Identifying business opportunities, understanding user needs, and uncovering operational challenges.
+- **Product Strategy:** Defining product vision, direction, objectives, and strategic priorities.
+- **Product Roadmapping:** Creating and maintaining product roadmaps, defining milestones, sequencing initiatives, and aligning delivery with business objectives.
+- **Product Design & UX:** Collaborating with UX/UI designers on user journeys, wireframes, workflows, and prototypes to translate user needs into intuitive experiences.
+- **Product Definition:** Gathering requirements and creating PRDs, user stories, functional specifications, and acceptance criteria.
+- **Prioritisation:** Evaluating initiatives based on business value, customer needs, technical complexity, and effort.
+- **Product Delivery:** Working closely with engineering and design teams to drive execution, manage dependencies, and ensure successful delivery.
+- **Stakeholder Management:** Aligning business and technical stakeholders, managing expectations, and communicating product decisions.
+- **Product Analytics:** Monitoring product adoption, performance, user behaviour, and business outcomes to identify improvement opportunities.
+
+## Skills & Competencies
+
+**Product Management:** Product Strategy · Product Discovery · Roadmapping · Prioritisation · Requirements Definition · PRD Writing · Stakeholder Management · Cross-functional Delivery · UX Collaboration
+
+**Product Domains:** B2B2B2C SaaS · Fintech · Payments · Platform Products · Merchant Experience · POS · Loyalty · Customer Engagement · Marketing Automation
+
+**Data & Analytics:** Product Analytics · Performance Dashboards · Customer Segmentation · Data-driven Decision Making · Customer Retention
+
+---
+
+## About This Portfolio
+
+This repository showcases selected product initiatives and demonstrates my approach to building and evolving products within a complex, multi-sided SaaS ecosystem.
+
+It focuses on the problems addressed, product decisions made, solutions delivered, and measurable outcomes.
+
+The intention is to showcase not only what was built, but also the product thinking behind it: understanding user needs, balancing business objectives, navigating technical complexity, and delivering meaningful outcomes.
+
+**Confidentiality:** This portfolio is presented for professional demonstration purposes. Proprietary company information, sensitive business data, and customer information have been excluded.
