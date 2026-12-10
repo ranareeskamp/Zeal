@@ -69,7 +69,7 @@ Transformed the merchant experience from basic performance monitoring into a dat
 
 The combination of automation and merchant configurability allowed businesses to benefit from data-driven recommendations while retaining control over their customer engagement and loyalty strategies.
 
-3. POS (Point of Sale)
+### 3. POS (Point of Sale)
 
 A point-of-sale solution connecting in-person payment experiences with integrated loyalty capabilities.
 
@@ -108,15 +108,20 @@ The Admin Platform provided the operational capabilities needed to manage onboar
 - **Operational Management:** Provide centralised administrative capabilities to oversee activities across the platform.
 
 **My Product Contribution:**
+- Product Discovery: Identifying business opportunities, understanding user needs, and uncovering operational challenges.
+- Product Strategy: Defining product vision, direction, objectives, and strategic priorities.
+- Product Roadmapping: Creating and maintaining product roadmaps, defining milestones, sequencing initiatives, and aligning delivery with business objectives.
+- Product Design & UX: Collaborating with UX/UI designers on user journeys, wireframes, workflows, and prototypes to translate user needs into intuitive experiences.
+- Product Definition: Gathering requirements and creating PRDs, user stories, functional specifications, and acceptance criteria.
+- Prioritisation: Evaluating initiatives based on business value, customer needs, technical complexity, and effort.
+- Product Delivery: Working closely with engineering and design teams to drive execution, manage dependencies, and ensure successful delivery.
+- Stakeholder Management: Aligning business and technical stakeholders, managing expectations, and communicating product decisions.
+- Product Analytics: Monitoring product adoption, performance, user behaviour, and business outcomes to identify improvement opportunities.
 
-Worked on the development of the Admin Platform, with a specific focus on the payment provider approval flow, defining the requirements and workflows needed to support the review and approval process.in
-Product Management Area	Responsibilities
-Product Discovery	Identifying business opportunities, understanding user needs, and uncovering operational challenges
-Product Strategy	Defining product vision, direction, objectives, and strategic priorities
-Product Roadmapping	Creating and maintaining product roadmaps, defining milestones, sequencing initiatives, and aligning delivery with business objectives
-Product Design & UX	Collaborating with UX/UI designers on user journeys, wireframes, workflows, prototypes, and translating user needs into intuitive experiences
-Product Definition	Requirements gathering, PRDs, user stories, functional specifications, and acceptance criteria
-Prioritisation	Evaluating and prioritising initiatives based on business value, customer needs, technical complexity, and effort
-Product Delivery	Working closely with engineering and design teams to drive execution, manage dependencies, and ensure successful delivery
-Stakeholder Management	Aligning business and technical stakeholders, managing expectations, and communicating product decisions
-Product Analytics	Monitoring product adoption, performance, user behaviour, and business outcomes to identify improvement opportunities
+  **Skills & Competencies:**
+
+Product Management: Product Strategy · Product Discovery · Roadmapping · Prioritisation · Requirements Definition · PRD Writing · Stakeholder Management · Cross-functional Delivery
+
+Product Domains: B2B2B2C SaaS · Fintech · Payments · Platform Products · Merchant Experience · POS · Loyalty · Customer Engagement · Marketing Automation
+
+Data & Analytics: Product Analytics · Performance Dashboards · Customer Segmentation · Data-driven Decision Making · Customer Retention
