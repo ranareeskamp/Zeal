@@ -26,10 +26,16 @@ Platform Development: Contributed to the development of an interconnected ecosys
 ### Product Portfolio
 ### 01. Payment Provider Platform
 
-**Built from the ground up**, the Payment Provider Platform is a centralised SaaS solution designed to help payment providers integrate Zeal into their payment terminals, manage their merchant networks, and monitor merchant performance.
-
 I owned the product development from initial concept and requirements definition through solution design, development, and delivery, translating business and operational needs into a scalable platform.
+the Payment Provider Platform is a centralised SaaS solution designed to help payment providers integrate Zeal into their payment terminals, manage their merchant networks, and monitor merchant performance.
 
+**Product Approach & Ownership**, 
+- Identified the need for a centralised platform to manage payment provider integrations and merchant networks.
+- Defined the product scope and translated operational requirements into platform capabilities.
+- Prioritised merchant self-service onboarding to reduce reliance on manual processes.
+- Worked with design and engineering to translate requirements into workflows and deliver the platform.
+- Drove adoption of the merchant upload functionality across integrated payment providers, reaching 100% adoption.
+  
 **Core capabilities:**
 
 - **Payment Terminal Integration:** Enable payment providers to integrate Zeal's services into their existing payment terminal infrastructure.
@@ -51,9 +57,15 @@ Established a centralised platform that enables payment providers to manage thei
 
 A data-driven SaaS platform designed to help merchants understand business performance, gain customer insights, and improve customer retention through automated segmentation, engagement strategies, and loyalty management.
 
+**Challenge & Product Decision**
+
+Merchants struggled with customer retention. While loyalty programmes helped incentivise repeat purchases, they weren't sufficient on their own. Merchants needed more proactive ways to understand customer behaviour, identify different customer groups, and engage with them to encourage repeat business.
+
+I identified this gap and decided to expand the platform beyond performance monitoring and loyalty management by introducing automated customer segmentation and engagement strategies. The goal was to help merchants move from simply rewarding customers to proactively understanding and engaging them.
+
 I built three core product capabilities from the ground up: performance analytics, automated customer segmentation, and automated customer engagement strategies.
 
-**Core capabilities & product initiatives:**
+**Core Capabilities & Product Initiatives:**
 
 - **Performance Analytics:** Built analytics capabilities enabling merchants to track business performance, monitor relevant metrics, and gain actionable insights into their operations and customer activity.
 
@@ -68,7 +80,6 @@ I built three core product capabilities from the ground up: performance analytic
 Transformed the merchant experience from basic performance monitoring into a data-driven engagement platform. By connecting analytics, customer segmentation, and automated engagement strategies, the platform enabled merchants to move from understanding their customers to taking targeted actions to improve engagement and retention.
 
 The combination of automation and merchant configurability allowed businesses to benefit from data-driven recommendations while retaining control over their customer engagement and loyalty strategies.
-
 ### 3. POS (Point of Sale)
 
 A point-of-sale solution connecting in-person payment experiences with integrated loyalty capabilities.
